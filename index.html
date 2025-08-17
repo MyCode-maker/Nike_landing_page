@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Niki</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- fonts links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- Icons links -->
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+
+
+</head>
+<body>
+
+    <div class="main">
+        <div class="nav">
+            <div class="nav1">
+                <a  href="index.html"><img  width="200px" src="niki.png" alt="logo"></a>
+                <ul>
+                    <li>Home</li>
+                    <li>Menu</li>
+                    <li>Women</li>
+                    <li>Collection</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="nav2">
+                <i class="ri-search-2-line"></i>
+                <i class="ri-shopping-cart-2-line"></i>
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+        <div class="content">
+            <div class="leftContent">
+                <h5>Explore limited edition</h5>
+                <h1>Nike limited edition</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed, asperiores distinctio magnam obcaecati ipsum corrupti ut assumenda..</p>
+                <button class="btn">Shop Now</button>
+            </div>
+            <div class="rightContent">
+                <div class="scroll">
+                    <div class="product">
+                    <img src="shoe (1).jpeg" alt="">
+                    <h4>Nike Air max 1</h4>
+                    <p class="category">Men's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$99</p>
+                </div>
+                <div class="product">
+                    <img src="shoe (2).jpeg" alt="">
+                    <h4>Nike Air Max 270</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$143</p>
+                </div>
+                <div class="product">
+                    <img src="shoe (3).jpeg" alt="">
+                    <h4>Nike Air Force 1</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$95</p>
+                </div>
+                <div class="product">
+                    <img src="shoe (4).jpeg" alt="">
+                    <h4>Nike Infinity Run</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$130</p>
+                </div>
+                <div class="product">
+                    <img src="shoe5 (4).jpeg" alt="">
+                    <h4>Blazer Mid</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$60</p>
+                </div>
+                <div class="product">
+                    <img src="shoe5 (3).jpeg" alt="">
+                    <h4>ZoomX Next%</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$108</p>
+                </div>
+                <div class="product">
+                    <img src="shoe5 (2).jpeg" alt="">
+                    <h4>React Infinity</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$98</p>
+                </div>
+                <div class="product">
+                    <img src="shoe5 (1).jpeg" alt="">
+                    <h4>Air Huarache</h4>
+                    <p class="category">Women's shoes</p>
+                    <p class="color">Multiple colors</p>
+                    <p class="price">$48</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+  const container = document.querySelector('.scroll');
+  let scrollTarget = 0;
+  let isScrolling = false;
+
+  container.addEventListener('wheel', function (e) {
+    e.preventDefault();
+
+    const maxScroll = container.scrollWidth - container.clientWidth;
+
+    scrollTarget += e.deltaY;
+    scrollTarget = Math.max(0, Math.min(scrollTarget, maxScroll)); // ✅ Clamping
+
+    if (!isScrolling) {
+      isScrolling = true;
+      smoothScroll();
+    }
+  });
+
+  function smoothScroll() {
+    const currentScroll = container.scrollLeft;
+    const distance = scrollTarget - currentScroll;
+    const step = distance * 0.1;
+
+    container.scrollLeft += step;
+
+    if (Math.abs(distance) > 0.5) {
+      requestAnimationFrame(smoothScroll);
+    } else {
+      container.scrollLeft = scrollTarget;
+      isScrolling = false;
+    }
+  }
+</script>
+
+
+</body>
+</html>
