@@ -1,4 +1,4 @@
-# Nike Landing Page 👟  
+# Nike Landing Page
 
 A modern **Nike Landing Page** designed with **HTML, CSS, and JavaScript**.  
 This project focuses on creating a clean, responsive, and visually appealing landing page for a product brand.  
