@@ -2,6 +2,8 @@
 
 A modern **Nike Landing Page** designed with **HTML, CSS, and JavaScript**.  
 This project focuses on creating a clean, responsive, and visually appealing landing page for a product brand.  
+
+## Demo Screenshot
   ![alt image](https://github.com/MyCode-maker/Nike_landing_page/blob/4ec992d0685a42aa7cd696797a16bd2fa4a4ac09/niki.JPG)
 
 ## Features  
